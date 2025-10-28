@@ -11,6 +11,11 @@ function clearDisplay() {
     displayElement.value = '';
 }
 
+// Function to remove the last character (backspace)
+function backspace() {
+    displayElement.value = displayElement.value.slice(0, -1);
+}
+
 // Function to calculate the result
 function calculate() {
     try {
